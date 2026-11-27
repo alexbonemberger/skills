@@ -4,7 +4,6 @@ import hashlib
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlsplit
 
 MAX_BYTES = 2_000_000
 SPECIAL = {'END', 'RESUME_ORIGIN', 'ROTATE_CHAT'}
@@ -37,10 +36,10 @@ def identifier(value):
 def prompt(value):
     require(type(value) is str and bool(value.strip()) and len(value) <= 100_000 and '\x00' not in value, 'invalid prompt')
 
+CONVERSATION_URL = re.compile(r'https://chatgpt\.com(?:/g/g-p-[0-9a-f]{32}(?:-[A-Za-z0-9][A-Za-z0-9_-]{0,127})?)?/c/[A-Za-z0-9_-]{1,128}')
+
 def conversation(value):
-    require(type(value) is str, 'invalid conversation URL')
-    u = urlsplit(value)
-    require(u.scheme == 'https' and u.netloc == 'chatgpt.com' and not u.query and not u.fragment and re.fullmatch(r'/c/[A-Za-z0-9_-]{1,128}', u.path) is not None and value == 'https://chatgpt.com'+u.path, 'unsupported initial conversation URL')
+    require(type(value) is str and CONVERSATION_URL.fullmatch(value) is not None, 'unsupported initial conversation URL')
     return value
 
 def parse_txt(text):

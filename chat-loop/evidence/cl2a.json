@@ -1,0 +1,19 @@
+{
+  "status": "CL2A_EXISTING_CHAT_REGISTERED_NATIVE",
+  "sourcePackageSha256": "3538b87ab8fff6544197020da0b03122cc182f1ac37d9c7904b6e17882807bb6",
+  "nativeObservation": "OBSERVED",
+  "stableSelectedChats": 1,
+  "windowErrors": 0,
+  "generation": 1,
+  "projectScope": true,
+  "quickCheck": "ok",
+  "dispatches": 0,
+  "newChats": 0,
+  "nativeEvidenceOrigin": "user supplied Windows report; local DB verified before publication",
+  "limitations": [
+    "single identity lab",
+    "no delivery or response",
+    "no initial create or successor",
+    "no browser profile attestation"
+  ]
+}
