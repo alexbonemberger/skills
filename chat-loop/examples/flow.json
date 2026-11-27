@@ -1,0 +1,10 @@
+{
+  "version":"1.0", "name":"canary-flow", "start":"01",
+  "chats":[{"id":"arquiteto","initialization":{"mode":"create"}},{"id":"executor","initialization":{"mode":"create"}}],
+  "settings":{"allowDynamicSteps":true,"maxTotalMessages":20,"maxDurationSeconds":900,"maxRotationsPerChat":2,"maxDynamicSteps":5},
+  "steps":[
+    {"id":"01","chat":"arquiteto","prompt":"Responda CANARY_01.","next":"02","maxAttempts":2},
+    {"id":"02","chat":"executor","prompt":"Responda CANARY_02.","on":{"PASS":"END","BUILD_ERROR":"07","CONTEXT_LIMIT":"ROTATE_CHAT"},"maxAttempts":3},
+    {"id":"07","chat":"executor","prompt":"Diagnostique o erro e proponha correção.","next":"RESUME_ORIGIN","maxAttempts":2}
+  ]
+}

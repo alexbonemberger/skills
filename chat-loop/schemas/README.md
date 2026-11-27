@@ -1,0 +1,3 @@
+# Contrato de entrada CL1
+
+O contrato executável é `../runtime/validate.py`; `../examples/flow.json` representa a forma canônica da versão 1.0. O validador exige campos exatos, rejeita duplicidades, verifica referências, alcançabilidade e existência de uma rota END. Não demonstra que END será alcançado em execução real. Limites de protótipo: 2 MB por entrada, até 1000 etapas, 32 identidades, prompt até 100 mil caracteres. O adaptador inicial aceitará URL canônica `https://chatgpt.com/c/<id>`; chats em rotas de projetos ainda não são aceitos no CL1, serão tratados no CL2 após atestação do formato. TXT usa separador em linha e é validado sem registro de chat. O cadastro, expansão, recuperação e rotação são requisitos futuros, não implementações CL1.
