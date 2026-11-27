@@ -1,0 +1,20 @@
+{
+  "phase": "CL2-B6",
+  "status": "CL2B6_INITIAL_CHAT_CREATED_REGISTERED_NATIVE",
+  "dispatches": 1,
+  "dispatchState": "UI_ACK_OBSERVED",
+  "newChatsVerified": 1,
+  "registered": 1,
+  "registrationMode": "automatic",
+  "generation": 1,
+  "stableObservations": 2,
+  "quickCheck": "ok",
+  "priorEvidenceVerified": 8,
+  "oldRegistryPreserved": true,
+  "operatorVisualConfirmation": true,
+  "nativeQualificationScope": "private calibrated V1; public parameterization offline only",
+  "sourcePackageSha256": "07bdfa7de4a91c60059de7ea2f9415507fbd21b7017f485c604e3a587c71bfb4",
+  "responseCompletionVerified": false,
+  "automaticNavigationVerified": false,
+  "rotationVerified": false
+}
