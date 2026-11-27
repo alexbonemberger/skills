@@ -1,0 +1,5 @@
+Teste isolado Chat-Loop CL3, etapa 1 de 3. Sem ferramentas ou outras acoes.
+---PROMPT---
+Teste isolado Chat-Loop CL3, etapa 2 de 3. Sem ferramentas ou outras acoes.
+---PROMPT---
+Teste isolado Chat-Loop CL3, etapa 3 de 3. Sem ferramentas ou outras acoes.

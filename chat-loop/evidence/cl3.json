@@ -1,0 +1,20 @@
+{
+  "phase": "CL3",
+  "status": "CL3_THREE_SEQUENTIAL_ACKS_NATIVE",
+  "confirmedMessages": 3,
+  "dispatchIntents": 3,
+  "newChats": 0,
+  "durationSeconds": 71.985,
+  "quickCheck": "ok",
+  "priorEvidencePreserved": true,
+  "operatorVisualConfirmation": true,
+  "stableObservationsPerStep": [
+    3,
+    3,
+    3
+  ],
+  "sourcePackageSha256": "8d8bb5d46d5fa14af78e93f98ec85ca2e32942dc17c7dd11d95159c4793e847d",
+  "scope": "private fixed fixture; public core extraction offline tested",
+  "generalResponseCompletionVerified": false,
+  "rotationVerified": false
+}

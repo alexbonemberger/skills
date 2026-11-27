@@ -1,0 +1,4 @@
+# CL3 — prova sequencial TXT
+Três prompts de teste, três ACKs e compositor vazio observados nativamente no mesmo chat de Projeto, sem intervenção entre etapas. 71,985 s; banco SQLite íntegro. O adaptador Send-Step.ps1 é idêntico ao testado. sequential_lab.py extrai as primitivas do runner privado, sem seus pins nem ponto de entrada de despacho. O teste fixture-only permanece. O módulo não é um CLI de execução arbitrária. O reconhecimento UIA de ACK e ausência de controles conhecidos de geração não comprova término universal nem entrega direta no servidor. Não repetir efeito incerto. Não publicar bancos, URLs, nonces ou prompts privados. Próximo gate CL4: fluxo JSON, classificação tipada e tratamento de erros; CL5: continuidade automática de linhagem.
+
+`python -B -m unittest discover -s chat-loop/tests -v`
